@@ -147,12 +147,12 @@ Record assumptions when an answer is unavailable. Tell us which unanswered quest
 
 | Area | Weight | Signals |
 |---|---:|---|
-| Customer discovery & product judgment | 20% | Finds the real decision, asks questions that change the design, scopes coherently. |
-| Working prototype & UX | 25% | The core flow works, responds quickly, shows evidence and uncertainty, and is easy to run. |
-| Architecture & integration | 20% | Explains how the system scales beyond the sample, fits legacy constraints, and distinguishes shortcuts. |
+| Customer discovery & product judgment | 15% | Finds the real decision, asks questions that change the design, scopes coherently. |
+| Working prototype & UX | 20% | The core flow works, responds quickly, shows evidence and uncertainty, and is easy to run. |
+| Architecture & integration | 15% | Explains how the system scales beyond the sample, fits legacy constraints, and distinguishes shortcuts. |
 | AI/data reasoning | 15% | Retrieval tied to source documents, defensible estimates, evaluation, and citations. |
 | Security & legal risk | 10% | ACLs, ethical walls, privilege, sensitive data, audit, accountability. |
-| Communication | 10% | Clear customer narrative, focused demo, honest tradeoffs, and concise answers. |
+| Presentation & communication | 25% | Leads with a recommendation, runs a focused demo, explains tradeoffs plainly, and answers questions directly. |
 
 ## 10. Getting started
 
