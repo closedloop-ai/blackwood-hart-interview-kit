@@ -7,7 +7,7 @@
 **Status:** Final draft, deal not closed  
 **Format:** Negotiation composite, 16 sections and unresolved-issues schedule
 
-> This synthetic file preserves the last exchanged positions because no agreement was executed. Bracketed notes summarize the firm's proposed language and Pinegate's final response.
+> Matter record: No agreement was executed. This file preserves the last exchanged positions and summarizes each party's final language.
 
 This proposed Supplier Master Agreement would have governed the purchase of control assemblies and related engineering services by Helix Motor Works, Inc. (**Buyer**) from Pinegate Components, Inc. (**Supplier**).
 

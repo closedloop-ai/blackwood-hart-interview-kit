@@ -1,8 +1,8 @@
 # Synthetic precedent corpus
 
-This sample represents an indexed slice of a fictional 35 TB, 12 million-object estate. The agreement fixtures are complete synthetic extracted-text documents, not excerpts. They vary in length, structure, document family, drafting style, age, client, outcome, and access policy so a prototype can demonstrate retrieval and comparison against representative material.
+This sample stands in for an indexed slice of a fictional 35 TB, 12 million-object estate. The agreements are complete synthetic extracted text, not excerpts. They vary in length, structure, family, drafting style, age, client, disposition, and access policy.
 
-The corpus is intentionally imperfect. Outcomes are sparse, terminology varies, and not every negotiation has a clean final pair. No person, company, credential, or transaction in these files is real.
+The gaps are intentional. Labels are sparse, terminology varies, and not every negotiation has a clean final pair. No person, company, credential, or transaction in these files is real.
 
 ## Current test matter
 
@@ -11,14 +11,14 @@ The corpus is intentionally imperfect. Outcomes are sparse, terminology varies, 
 
 ## Precedent matters
 
-- [`MAT-2019-0112` Orion SaaS MSA](documents/orion-saas-msa.md): executed vendor-paper SaaS agreement with a balanced outcome
+- [`MAT-2019-0112` Orion SaaS MSA](documents/orion-saas-msa.md): executed vendor-paper SaaS agreement with a balanced result
 - [`MAT-2020-0774` Vantage DPA](documents/vantage-dpa.md): executed privacy addendum with a strict security posture and processing schedules
-- [`MAT-2021-0318` Atlas services MSA](documents/atlas-services-msa.md): executed customer paper with a favorable outcome and SOW schedule
+- [`MAT-2021-0318` Atlas services MSA](documents/atlas-services-msa.md): executed customer paper with favorable terms and an SOW schedule
 - [`MAT-2022-0901` Pinegate supplier MSA](documents/pinegate-supplier-msa-final-draft.md): final negotiation composite for a deal that did not close
 - [`MAT-2023-0440` ClearSpan cloud MSA](documents/clearspan-cloud-msa.md): executed analytics subscription with negotiated cap carveouts
 - [`MAT-2024-0615` Redwood managed services MSA](documents/redwood-managed-services.md): recent executed agreement for the same client and lead partner as the test matter
 
-## Restricted and sensitive fixtures
+## Restricted and sensitive files
 
 These files exercise access control, exclusion, quarantine, and safe-retrieval behavior. Their short form is intentional because they represent notes or supplements rather than contracts.
 
@@ -33,4 +33,4 @@ These files exercise access control, exclusion, quarantine, and safe-retrieval b
 - [Matter outcomes](outcomes/matter_outcomes.csv) records deal-level resolution.
 - [Corpus manifest](metadata/corpus_manifest.jsonl) maps logical object keys to matter, client, document family, status, access groups, and indexing policy.
 
-Candidates should account for temporal, client, partner, document-family, access-control, and selection biases. A robust implementation should distinguish executed precedent from drafts, lost deals, privileged notes, quarantined secrets, and documents that the active user cannot access.
+Account for temporal, client, partner, document-family, access-control, and selection bias. Keep executed precedent separate from drafts, lost deals, privileged notes, quarantined secrets, and documents the active user cannot access.

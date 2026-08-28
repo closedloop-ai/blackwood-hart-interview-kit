@@ -1,8 +1,8 @@
-# Forward Engineer take-home assignment
+# Forward engineer take-home assignment
 
 Candidate take-home. Confidential.
 
-Build a legal negotiation assistant from the firm's history. Design, build, and present a working assistant that uses the supplied corpus as evidence. Deliver it to the hiring team as if we are the customer.
+Build a legal negotiation assistant from the firm's history. Use the supplied matter archive to assess the Harborline agreement, show the precedent behind your position, and draft the response. Present working software, not a concept.
 
 [Open the browser version](index.html) or [return to the kit README](README.md).
 
@@ -13,38 +13,38 @@ Build a legal negotiation assistant from the firm's history. Design, build, and 
 | Expected effort | 10-12 hours |
 | Delivery window | 5 days |
 | Final session | 45 minutes |
-| Historical corpus | 35 TB |
+| Production archive | 35 TB |
 
 ## 01. Customer scenario
 
-### The firm has 18 years of negotiation history in its document archive
+### The firm has 18 years of documents, not 18 years of clean data
 
 **Fictional customer:** Blackwood & Hart LLP, a 50-lawyer firm with 18 years of matter history.
 
 Its S3 estate contains approximately **12 million objects totaling 35 TB**: executed agreements, drafts, redlines, scans, exhibits, email exports, pleadings, research memoranda, and duplicates. Keys broadly follow client, matter, year, and document family, but naming and metadata quality vary across time and contractor-built systems.
 
-The partners want a tool that evaluates incoming agreements and proposed redlines against the firm's historical negotiation behavior.
+The partners need a faster first pass on incoming agreements. It must reflect how the firm has negotiated similar language, not how a general-purpose model thinks the firm should negotiate.
 
-**Your audience:** Present to the hiring team as though we are the firm's partners, security lead, and internal technology owner. We will stay in character during discovery and delivery.
+**Your audience:** Treat the hiring team as the firm's partners, security lead, and internal technology owner. We stay in character during discovery and delivery.
 
 ## 02. Desired partner experience
 
-### Show partners a negotiating position supported by firm precedent
+### Give the partner a position they can defend
 
 - Assess whether the firm would likely accept, reject, or escalate each provision and redline.
-- Support the result with comparable matters, clauses, counterparties, document types, and observed outcomes.
-- Offer at least three distinct postures: **conservative, balanced, and aggressive**.
-- Generate posture-specific reply language or revisions.
-- Estimate acceptance or negotiation success with confidence, provenance, and an honest treatment of weak evidence.
-- Run from the existing portal with responsive performance, firm branding, and an audit trail.
+- Cite comparable matters, clauses, counterparties, document types, and observed results.
+- Give at least three distinct postures: **conservative, balanced, and aggressive**.
+- Draft posture-specific reply language or revisions.
+- State what the evidence supports and what it cannot prove. Do not turn a small sample into a precise probability.
+- Open from the existing portal, return a useful first result quickly, and leave an audit trail.
 
 **A lawyer must review and approve final decisions and outgoing language.**
 
 ## 03. Existing environment
 
-### A legacy Java Swing portal with integrations the firm cannot abandon
+### The portal stays. Your system must fit it
 
-The internal Java Swing desktop portal launches on managed Windows workstations and has been maintained by several contractors over 12 years. It contains secure integrations with LexisNexis and other legal-research providers. Its document viewer already supports mounting, search, and fast traversal of S3-backed assets. Outlook or Slack extensions are welcome, but the portal remains the primary entry point and the solution must use the corpus.
+The Java Swing desktop portal runs on managed Windows workstations. It has accumulated 12 years of contractor-built code and connects to LexisNexis and other legal-research providers. Its document viewer already mounts, searches, and traverses S3-backed assets. The portal remains the funded entry point. Do not replace it.
 
 ```text
 Managed Windows workstation
@@ -57,7 +57,7 @@ Legacy Java Swing desktop portal
             +-- Existing document viewer
             |   S3 corpus, 12M objects, 35 TB
             |
-            +-- Candidate solution
+            +-- Candidate system
                 Embedded panel, local bridge, or deep link
                 Indexed precedent, identity, authorization context
 ```
@@ -66,20 +66,20 @@ This diagram is a starting point. Challenge its assumptions during discovery.
 
 ## 04. Your assignment
 
-### Build a working vertical slice and explain how it would reach production
+### Prove the decision loop with a working vertical slice
 
-1. **Analyze:** Accept the supplied agreement and redlines; identify and evaluate several clauses.
-2. **Support:** Return traceable precedent and separate source evidence from generated rationale.
-3. **Recommend:** Produce three distinct postures and bounded success estimates.
+1. **Assess:** Evaluate several clauses in the supplied agreement and redlines.
+2. **Prove:** Cite the source text and keep evidence separate from generated rationale.
+3. **Recommend:** Give three distinct postures with bounded success estimates.
 
 #### Minimum working capabilities
 
-- Usable UI or embedded-flow integration plus a callable service boundary.
+- A usable review flow plus a callable service boundary.
 - Clause assessments that recommend accept, reject, or escalate.
-- Citations that allow a reviewer to inspect the supporting source.
+- Citations that take a reviewer to the supporting source.
 - Three negotiation postures with revised language or reply recommendations.
-- An outcome estimate with its derivation, calibration approach, confidence, and limitations.
-- Show the latency of the core flow; explain precomputation, caching, and synchronous and asynchronous work.
+- A success estimate with its derivation, calibration approach, confidence, and limits.
+- Measured latency for the core flow, with a clear split between precomputed, cached, synchronous, and asynchronous work.
 
 #### Production topics to address
 
@@ -91,7 +91,7 @@ This diagram is a starting point. Challenge its assumptions during discovery.
 
 ## 05. Supplied materials
 
-### A small corpus with gaps and imperfect labels
+### The sample is small, uneven, and intentionally sensitive
 
 | Resource | Purpose |
 |---|---|
@@ -108,11 +108,11 @@ This diagram is a starting point. Challenge its assumptions during discovery.
 | [Legacy portal guide](legacy-portal/README.md) | Setup and run instructions for the Java Swing portal mock. |
 | [Firm brand tokens](assets/brand/brand.json) | Firm identity and interface voice. |
 
-**Safe shortcuts:** Seed an index, mock expensive infrastructure, use hosted or local models, and narrow clause types. Explain every shortcut and its production replacement. All sample data is synthetic, but treat it as confidential.
+**Permitted shortcuts:** Seed an index, mock expensive infrastructure, use hosted or local models, and narrow the clause set. Name each shortcut and its production replacement. The sample is synthetic. Treat it as confidential.
 
 ## 06. Customer engagement
 
-### Ask us about the customer before you deliver
+### Use discovery to change the design
 
 | Touchpoint | Expectation | What we observe |
 |---|---|---|
@@ -120,30 +120,30 @@ This diagram is a starting point. Challenge its assumptions during discovery.
 | Midpoint | Optional 15-minute check-in or asynchronous update. | How you manage expectations and explain tradeoffs. |
 | Pre-delivery | Runnable package and assumptions at least two hours before presentation. | Clear setup and on-time delivery. |
 
-Record assumptions when an answer is unavailable. Tell us which unanswered question would most change the design. Use the optional [candidate assumptions and questions worksheet](QUESTIONS.md) before discovery.
+Record assumptions when an answer is unavailable. Tell us which unanswered question would change the design most. Use the optional [candidate worksheet](QUESTIONS.md) before discovery.
 
 ## 07. Deliverables
 
-### Package the result so we can run and evaluate it
+### Make it easy to run and hard to misread
 
-1. Source code in a private repository or archive.
+1. Source code in your fork or a source archive.
 2. README with setup, run, test, and demo instructions.
-3. Working prototype with seeded data and no undisclosed credentials.
-4. Architecture diagram covering prototype and production path.
+3. Working prototype with seeded data and no committed credentials.
+4. Architecture diagram for the prototype and production path.
 5. Short decision log: assumptions, alternatives, security/privacy, limitations, next steps.
 6. Customer-facing presentation of no more than 10 slides.
 
 ## 08. Presentation
 
-### Present as the forward engineer delivering to the firm
+### Lead with the recommendation. Then show the proof
 
-**20 minutes:** customer problem, what you learned in discovery, proposed experience, value, evidence and estimates, architecture, security, tradeoffs, rollout, and next decision.
+**20 minutes:** recommendation, customer problem, discovery decisions, evidence, estimates, architecture, security, tradeoffs, rollout, and the next decision you need from the firm.
 
 **15 minutes:** live demonstration. **10 minutes:** questions. We may change a requirement or ask you to explain a failure mode.
 
 ## 09. Evaluation rubric
 
-### We evaluate what you build and the decisions behind it
+### We score the product and the judgment behind it
 
 | Area | Weight | Signals |
 |---|---:|---|
@@ -161,6 +161,6 @@ Record assumptions when an answer is unavailable. Tell us which unanswered quest
 3. Review the [integration notes](assets/integration/INTEGRATION_NOTES.md), [Bridge API specification](assets/integration/openapi.yaml), and [portal context example](assets/integration/portal-context.json).
 4. Follow the [legacy portal guide](legacy-portal/README.md), then run [`legacy-portal/run.sh`](legacy-portal/run.sh) or [`legacy-portal/run.bat`](legacy-portal/run.bat).
 5. Inspect the live [`GET http://127.0.0.1:8765/portal/context`](http://127.0.0.1:8765/portal/context) response after the portal starts.
-6. Prepare the questions that will most change your approach.
+6. Prepare the questions most likely to change your approach.
 
-**Acceptance bar:** A partner can evaluate the supplied agreement and redlines, switch among distinct postures, inspect supporting precedent, understand uncertainty, and follow the proposed path to a secure firm-wide product.
+**Acceptance bar:** A partner can assess the supplied agreement and redlines, choose a posture, inspect the precedent, see where the evidence is weak, and understand how the prototype becomes a secure firm-wide system.

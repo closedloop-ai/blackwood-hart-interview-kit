@@ -11,7 +11,7 @@ paths:
       responses: {'200': {description: Portal context, content: {application/json: {schema: {$ref: '#/components/schemas/PortalContext'}}}}}
   /portal/events:
     post:
-      summary: Records a mock audit event emitted by the candidate solution
+      summary: Records a mock audit event emitted by the candidate system
       requestBody: {required: true, content: {application/json: {schema: {type: object}}}}
       responses: {'202': {description: Accepted}}
 components:

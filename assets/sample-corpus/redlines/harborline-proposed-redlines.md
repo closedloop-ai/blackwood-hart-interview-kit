@@ -6,13 +6,13 @@
 **Prepared by:** Blackwood & Hart LLP  
 **Draft date:** February 12, 2026  
 **Status:** Client review draft, not sent  
-**Format:** Extracted text from a synthetic comparison document
+**Format:** Extracted text from a comparison document
 
 ## Drafting Conventions
 
 The entries below describe proposed changes to the incoming agreement. Text labeled **Replace** is Harborline language to be removed. Text labeled **With** or **Add** is Northstar language to be inserted. Unlisted provisions remain under review and are not affirmatively accepted.
 
-The document contains negotiation positions, not an executed agreement. Candidates may parse it directly or convert it to a structured representation.
+This document contains negotiation positions, not an executed agreement.
 
 ## RL-001: Fees / Section 8
 

@@ -8,8 +8,6 @@
 **Status:** Under legal review  
 **Format:** Extracted text, 19 sections and two exhibits
 
-> This synthetic document is the primary test agreement. It does not describe a real company or transaction.
-
 This Master Services Agreement (the **Agreement**) is entered into as of the date of the last signature below (the **Effective Date**) by and between Harborline Logistics, Inc., a Delaware corporation with offices in Wilmington, Delaware (**Harborline**), and Northstar Retail Group, Inc., a Delaware corporation with offices in Chicago, Illinois (**Customer**). Each is a **Party** and together they are the **Parties**.
 
 ## Background
@@ -214,4 +212,4 @@ Monthly availability below 99.5 percent qualifies for a credit equal to five per
 | Freight audit and payment module | Up to 2.5 million invoices | 36 months | $280,000 |
 | Implementation services | Fixed scope | 9 months | $350,000 |
 
-This summary is provided for document-shape realism. Commercial terms are synthetic and remain subject to a separately signed Order Form.
+Fees remain subject to a separately signed Order Form.

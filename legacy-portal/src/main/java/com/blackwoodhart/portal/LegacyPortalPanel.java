@@ -168,11 +168,11 @@ public final class LegacyPortalPanel extends JPanel implements AutoCloseable {
     panel.setBorder(new EmptyBorder(20, 20, 20, 20));
     JTextArea info =
         new JTextArea(
-            "Candidate integration sandbox\n\n"
+            "Integration test surface\n\n"
                 + "The portal exposes GET /portal/context and POST /portal/events on loopback "
-                + "port 8765. Configure your solution URL below. The launcher opens the "
-                + "solution in an external browser. During the "
-                + "presentation, explain how you would integrate it securely in production.");
+                + "port 8765. Enter your prototype URL below. The portal opens it in the "
+                + "default browser. During the review, show how you would authenticate and "
+                + "embed this flow in production.");
     info.setEditable(false);
     info.setLineWrap(true);
     info.setWrapStyleWord(true);
@@ -182,7 +182,7 @@ public final class LegacyPortalPanel extends JPanel implements AutoCloseable {
 
     JPanel controls = new JPanel(new BorderLayout(8, 8));
     controls.add(solutionUrl, BorderLayout.CENTER);
-    JButton launch = new JButton("Open candidate solution");
+    JButton launch = new JButton("Open prototype");
     launch.addActionListener(event -> launchSolution());
     controls.add(launch, BorderLayout.EAST);
     panel.add(controls, BorderLayout.SOUTH);
@@ -196,12 +196,12 @@ public final class LegacyPortalPanel extends JPanel implements AutoCloseable {
               solutionUrl.getText().trim()
                   + "?portalContext=http%3A%2F%2F127.0.0.1%3A8765%2Fportal%2Fcontext");
       Desktop.getDesktop().browse(uri);
-      log("Opened candidate solution: " + uri.getHost());
+      log("Opened prototype: " + uri.getHost());
     } catch (Exception exception) {
       JOptionPane.showMessageDialog(
           this,
           exception.getMessage(),
-          "Unable to launch",
+          "Unable to open prototype",
           JOptionPane.ERROR_MESSAGE);
     }
   }

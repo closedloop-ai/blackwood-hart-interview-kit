@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="ClosedLoop Forward Engineer take-home assignment for the fictional Blackwood &amp; Hart LLP customer scenario.">
-  <title>Forward Engineer Take-Home | ClosedLoop</title>
+  <meta name="description" content="Closedloop.ai Forward engineer take-home assignment for the fictional Blackwood &amp; Hart LLP customer scenario.">
+  <title>Forward engineer take-home | Closedloop.ai</title>
   <style>
     @font-face {
       font-family: "Geist";
@@ -141,8 +141,8 @@
   <a class="skip-link" href="#main-content">Skip to assignment</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <img class="closedloop-logo" src="assets/brand/closedloop-logo.svg" alt="ClosedLoop" width="1324" height="200">
-      <div class="header-context">Forward Engineer exercise</div>
+      <img class="closedloop-logo" src="assets/brand/closedloop-logo.svg" alt="Closedloop.ai" width="1324" height="200">
+      <div class="header-context">Forward engineer exercise</div>
     </div>
   </header>
 
@@ -150,7 +150,7 @@
     <div class="shell hero-inner">
       <p class="eyebrow">Candidate take-home · Confidential</p>
       <h1 id="page-title">Build a legal negotiation assistant from the firm’s history.</h1>
-      <p class="lead">Design, build, and present a working legal negotiation assistant that uses the supplied corpus as evidence. Deliver it to the hiring team as if we are the customer.</p>
+      <p class="lead">Use the supplied matter archive to assess the Harborline agreement, show the precedent behind your position, and draft the response. Present working software, not a concept.</p>
       <div class="hero-actions" aria-label="Assignment resources">
         <a class="button" href="ASSIGNMENT.md">Read Markdown version</a>
         <a class="button button-outline" href="#start">Getting started</a>
@@ -159,7 +159,7 @@
         <div class="fact"><span class="fact-value">10 to 12 hours</span><span class="fact-label">Expected effort</span></div>
         <div class="fact"><span class="fact-value">5 days</span><span class="fact-label">Delivery window</span></div>
         <div class="fact"><span class="fact-value">45 minutes</span><span class="fact-label">Final session</span></div>
-        <div class="fact"><span class="fact-value">35 TB</span><span class="fact-label">Historical corpus</span></div>
+        <div class="fact"><span class="fact-value">35 TB</span><span class="fact-label">Production archive</span></div>
       </div>
       <details class="mobile-outline">
         <summary>Assignment outline</summary>
@@ -205,34 +205,34 @@
         <header class="chapter-header"><p class="chapter-number">Chapter 01</p><h2 class="chapter-title" id="chapter-context">Understand the firm</h2></header>
         <section class="assignment-section" id="scenario" aria-labelledby="scenario-title">
           <p class="section-kicker">01 · Customer scenario</p>
-          <h3 class="section-title" id="scenario-title">The firm has 18 years of negotiation history in its document archive.</h3>
+          <h3 class="section-title" id="scenario-title">The firm has 18 years of documents, not 18 years of clean data.</h3>
           <div class="customer-lockup">
             <img src="assets/brand/logo.svg" alt="Blackwood &amp; Hart LLP" width="520" height="100">
             <div><p class="customer-label">Fictional customer</p><p class="customer-summary">50-lawyer firm · 18 years of matter history</p></div>
           </div>
           <p>Blackwood & Hart LLP is a 50-lawyer firm. Its S3 estate contains approximately <strong>12 million objects totaling 35 TB</strong>: executed agreements, drafts, redlines, scans, exhibits, email exports, pleadings, research memoranda, and duplicates. Keys broadly follow client, matter, year, and document family, but naming and metadata quality vary across time and contractor-built systems.</p>
-          <p>The partners want a tool that evaluates incoming agreements and proposed redlines against the firm’s historical negotiation behavior.</p>
-          <aside class="alert" role="note" aria-label="Your audience"><div class="alert-title">Your audience</div><div class="alert-description">Present to the hiring team as though we are the firm’s partners, security lead, and internal technology owner. We will stay in character during discovery and delivery.</div></aside>
+          <p>The partners need a faster first pass on incoming agreements. It must reflect how the firm has negotiated similar language, not how a general-purpose model thinks the firm should negotiate.</p>
+          <aside class="alert" role="note" aria-label="Your audience"><div class="alert-title">Your audience</div><div class="alert-description">Treat the hiring team as the firm’s partners, security lead, and internal technology owner. We stay in character during discovery and delivery.</div></aside>
         </section>
 
         <section class="assignment-section" id="experience" aria-labelledby="experience-title">
           <p class="section-kicker">02 · Desired partner experience</p>
-          <h3 class="section-title" id="experience-title">Show partners a negotiating position supported by firm precedent.</h3>
+          <h3 class="section-title" id="experience-title">Give the partner a position they can defend.</h3>
           <ul>
             <li>Assess whether the firm would likely accept, reject, or escalate each provision and redline.</li>
-            <li>Support the result with comparable matters, clauses, counterparties, document types, and observed outcomes.</li>
-            <li>Offer at least three distinct postures: <strong>conservative, balanced, and aggressive</strong>.</li>
-            <li>Generate posture-specific reply language or revisions.</li>
-            <li>Estimate acceptance or negotiation success with confidence, provenance, and an honest treatment of weak evidence.</li>
-            <li>Run from the existing portal with responsive performance, firm branding, and an audit trail.</li>
+            <li>Cite comparable matters, clauses, counterparties, document types, and observed results.</li>
+            <li>Give at least three distinct postures: <strong>conservative, balanced, and aggressive</strong>.</li>
+            <li>Draft posture-specific reply language or revisions.</li>
+            <li>State what the evidence supports and what it cannot prove. Do not turn a small sample into a precise probability.</li>
+            <li>Open from the existing portal, return a useful first result quickly, and leave an audit trail.</li>
           </ul>
           <p><strong>A lawyer must review and approve final decisions and outgoing language.</strong></p>
         </section>
 
         <section class="assignment-section" id="environment" aria-labelledby="environment-title">
           <p class="section-kicker">03 · Existing environment</p>
-          <h3 class="section-title" id="environment-title">A legacy Java Swing portal with integrations the firm cannot abandon.</h3>
-          <p>The internal Java Swing desktop portal launches on managed Windows workstations and has been maintained by several contractors over 12 years. It contains secure integrations with LexisNexis and other legal-research providers. Its document viewer already supports mounting, search, and fast traversal of S3-backed assets. Outlook or Slack extensions are welcome, but the portal remains the primary entry point and the solution must use the corpus.</p>
+          <h3 class="section-title" id="environment-title">The portal stays. Your system must fit it.</h3>
+          <p>The Java Swing desktop portal runs on managed Windows workstations. It has accumulated 12 years of contractor-built code and connects to LexisNexis and other legal-research providers. Its document viewer already mounts, searches, and traverses S3-backed assets. The portal remains the funded entry point. Do not replace it.</p>
           <figure class="architecture-figure" aria-labelledby="architecture-caption">
             <div class="architecture">
               <div class="architecture-source architecture-node">Managed Windows workstation</div><div class="architecture-arrow" aria-hidden="true">↓</div>
@@ -241,7 +241,7 @@
               <div class="architecture-branches">
                 <div class="architecture-branch"><div class="architecture-node">Portal services</div><div class="architecture-arrow" aria-hidden="true">↓</div><div class="architecture-dependency">SSO · Matter ACLs · Audit · LexisNexis and research providers</div></div>
                 <div class="architecture-branch"><div class="architecture-node">Existing document viewer</div><div class="architecture-arrow" aria-hidden="true">↓</div><div class="architecture-dependency">S3 corpus · 12M objects · 35 TB</div></div>
-                <div class="architecture-branch"><div class="architecture-node">Candidate solution</div><div class="architecture-arrow" aria-hidden="true">↑</div><div class="architecture-dependency">Embedded panel, local bridge, or deep link · Indexed precedent · Identity and authorization context</div></div>
+                <div class="architecture-branch"><div class="architecture-node">Candidate system</div><div class="architecture-arrow" aria-hidden="true">↑</div><div class="architecture-dependency">Embedded panel, local bridge, or deep link · Indexed precedent · Identity and authorization context</div></div>
               </div>
             </div>
             <figcaption id="architecture-caption">This diagram is a starting point. Challenge its assumptions during discovery.</figcaption>
@@ -253,20 +253,20 @@
         <header class="chapter-header"><p class="chapter-number">Chapter 02</p><h2 class="chapter-title" id="chapter-build">Build the vertical slice</h2></header>
         <section class="assignment-section" id="assignment" aria-labelledby="assignment-title">
           <p class="section-kicker">04 · Your assignment</p>
-          <h3 class="section-title" id="assignment-title">Build a working vertical slice and explain how it would reach production.</h3>
-          <ol class="sequence" aria-label="Solution sequence">
-            <li><span class="sequence-number">01</span><div><h4>Analyze</h4><p>Accept the supplied agreement and redlines; identify and evaluate several clauses.</p></div></li>
-            <li><span class="sequence-number">02</span><div><h4>Support</h4><p>Return traceable precedent and separate source evidence from generated rationale.</p></div></li>
-            <li><span class="sequence-number">03</span><div><h4>Recommend</h4><p>Produce three distinct postures and bounded success estimates.</p></div></li>
+          <h3 class="section-title" id="assignment-title">Prove the decision loop with a working vertical slice.</h3>
+          <ol class="sequence" aria-label="System sequence">
+            <li><span class="sequence-number">01</span><div><h4>Assess</h4><p>Evaluate several clauses in the supplied agreement and redlines.</p></div></li>
+            <li><span class="sequence-number">02</span><div><h4>Prove</h4><p>Cite the source text and keep evidence separate from generated rationale.</p></div></li>
+            <li><span class="sequence-number">03</span><div><h4>Recommend</h4><p>Give three distinct postures with bounded success estimates.</p></div></li>
           </ol>
           <h4>Minimum working capabilities</h4>
           <ul>
-            <li>Usable UI or embedded-flow integration plus a callable service boundary.</li>
+            <li>A usable review flow plus a callable service boundary.</li>
             <li>Clause assessments that recommend accept, reject, or escalate.</li>
-            <li>Citations that allow a reviewer to inspect the supporting source.</li>
+            <li>Citations that take a reviewer to the supporting source.</li>
             <li>Three negotiation postures with revised language or reply recommendations.</li>
-            <li>An outcome estimate with its derivation, calibration approach, confidence, and limitations.</li>
-            <li>Show the latency of the core flow; explain precomputation, caching, and synchronous and asynchronous work.</li>
+            <li>A success estimate with its derivation, calibration approach, confidence, and limits.</li>
+            <li>Measured latency for the core flow, with a clear split between precomputed, cached, synchronous, and asynchronous work.</li>
           </ul>
           <h4>Production topics to address</h4>
           <ul>
@@ -280,7 +280,7 @@
 
         <section class="assignment-section" id="materials" aria-labelledby="materials-title">
           <p class="section-kicker">05 · Supplied materials</p>
-          <h3 class="section-title" id="materials-title">A small corpus with gaps and imperfect labels.</h3>
+          <h3 class="section-title" id="materials-title">The sample is small, uneven, and intentionally sensitive.</h3>
           <div class="table-region" role="region" aria-labelledby="materials-title" tabindex="0">
             <table>
               <caption>Files and directories included in the take-home kit.</caption>
@@ -301,14 +301,14 @@
               </tbody>
             </table>
           </div>
-          <aside class="alert" role="note" aria-label="Safe shortcuts"><div class="alert-title">Safe shortcuts</div><div class="alert-description">Seed an index, mock expensive infrastructure, use hosted or local models, and narrow clause types. Explain every shortcut and its production replacement. All sample data is synthetic, but treat it as confidential.</div></aside>
+          <aside class="alert" role="note" aria-label="Permitted shortcuts"><div class="alert-title">Permitted shortcuts</div><div class="alert-description">Seed an index, mock expensive infrastructure, use hosted or local models, and narrow the clause set. Name each shortcut and its production replacement. The sample is synthetic. Treat it as confidential.</div></aside>
         </section>
       </div>
       <div class="chapter" role="group" aria-labelledby="chapter-deliver">
         <header class="chapter-header"><p class="chapter-number">Chapter 03</p><h2 class="chapter-title" id="chapter-deliver">Work with the customer</h2></header>
         <section class="assignment-section" id="engagement" aria-labelledby="engagement-title">
           <p class="section-kicker">06 · Customer engagement</p>
-          <h3 class="section-title" id="engagement-title">Ask us about the customer before you deliver.</h3>
+          <h3 class="section-title" id="engagement-title">Use discovery to change the design.</h3>
           <div class="table-region" role="region" aria-labelledby="engagement-title" tabindex="0">
             <table class="stacked-mobile" role="table">
               <caption>Required and optional customer touchpoints.</caption>
@@ -320,17 +320,17 @@
               </tbody>
             </table>
           </div>
-          <p>Record assumptions when an answer is unavailable. Tell us which unanswered question would most change the design.</p>
+          <p>Record assumptions when an answer is unavailable. Tell us which unanswered question would change the design most.</p>
         </section>
 
         <section class="assignment-section" id="deliverables" aria-labelledby="deliverables-title">
           <p class="section-kicker">07 · Deliverables</p>
-          <h3 class="section-title" id="deliverables-title">Package the result so we can run and evaluate it.</h3>
+          <h3 class="section-title" id="deliverables-title">Make it easy to run and hard to misread.</h3>
           <ol>
-            <li>Source code in a private repository or archive.</li>
+            <li>Source code in your fork or a source archive.</li>
             <li>README with setup, run, test, and demo instructions.</li>
-            <li>Working prototype with seeded data and no undisclosed credentials.</li>
-            <li>Architecture diagram covering prototype and production path.</li>
+            <li>Working prototype with seeded data and no committed credentials.</li>
+            <li>Architecture diagram for the prototype and production path.</li>
             <li>Short decision log: assumptions, alternatives, security/privacy, limitations, next steps.</li>
             <li>Customer-facing presentation of no more than 10 slides.</li>
           </ol>
@@ -338,8 +338,8 @@
 
         <section class="assignment-section" id="presentation" aria-labelledby="presentation-title">
           <p class="section-kicker">08 · Presentation</p>
-          <h3 class="section-title" id="presentation-title">Present as the forward engineer delivering to the firm.</h3>
-          <p><strong>20 minutes:</strong> customer problem, what you learned in discovery, proposed experience, value, evidence and estimates, architecture, security, tradeoffs, rollout, and next decision.</p>
+          <h3 class="section-title" id="presentation-title">Lead with the recommendation. Then show the proof.</h3>
+          <p><strong>20 minutes:</strong> recommendation, customer problem, discovery decisions, evidence, estimates, architecture, security, tradeoffs, rollout, and the next decision you need from the firm.</p>
           <p><strong>15 minutes:</strong> live demonstration. <strong>10 minutes:</strong> questions. We may change a requirement or ask you to explain a failure mode.</p>
         </section>
       </div>
@@ -348,7 +348,7 @@
         <header class="chapter-header"><p class="chapter-number">Chapter 04</p><h2 class="chapter-title" id="chapter-evaluate">How we evaluate the exercise</h2></header>
         <section class="assignment-section" id="rubric" aria-labelledby="rubric-title">
           <p class="section-kicker">09 · Evaluation rubric</p>
-          <h3 class="section-title" id="rubric-title">We evaluate what you build and the decisions behind it.</h3>
+          <h3 class="section-title" id="rubric-title">We score the product and the judgment behind it.</h3>
           <div class="table-region" role="region" aria-labelledby="rubric-title" tabindex="0">
             <table class="stacked-mobile" role="table">
               <caption>How the completed exercise is evaluated.</caption>
@@ -367,16 +367,16 @@
 
         <section class="assignment-section" id="start" aria-labelledby="start-title">
           <p class="section-kicker">10 · Getting started</p>
-          <h3 class="section-title" id="start-title">Open the portal, inspect the corpus, then talk to the customer.</h3>
+          <h3 class="section-title" id="start-title">Fork, run, inspect, ask.</h3>
           <ol>
             <li><a href="https://github.com/closedloop-ai/blackwood-hart-interview-kit/fork">Fork the public kit</a>, then clone and work in your fork. Do not open a pull request against the upstream repository.</li>
             <li>Read the root <a href="README.md"><code>README.md</code></a>, <a href="assets/sample-corpus/README.md">corpus guide</a>, and <a href="QUESTIONS.md">candidate worksheet</a>.</li>
             <li>Review the <a href="assets/integration/INTEGRATION_NOTES.md">integration notes</a>, <a href="assets/integration/openapi.yaml">Bridge API specification</a>, and <a href="assets/integration/portal-context.json">portal context example</a>.</li>
             <li>Follow the <a href="legacy-portal/README.md">legacy portal guide</a>, then run <a href="legacy-portal/run.sh"><code>legacy-portal/run.sh</code></a> or <a href="legacy-portal/run.bat"><code>run.bat</code></a>.</li>
             <li>Inspect the live <a href="http://127.0.0.1:8765/portal/context"><code>GET http://127.0.0.1:8765/portal/context</code></a> response after the portal starts.</li>
-            <li>Prepare the questions that will most change your approach.</li>
+            <li>Prepare the questions most likely to change your approach.</li>
           </ol>
-          <p class="acceptance-bar"><strong>Acceptance bar:</strong> a partner can evaluate the supplied agreement and redlines, switch among distinct postures, inspect supporting precedent, understand uncertainty, and follow the proposed path to a secure firm-wide product.</p>
+          <p class="acceptance-bar"><strong>Acceptance bar:</strong> a partner can assess the supplied agreement and redlines, choose a posture, inspect the precedent, see where the evidence is weak, and understand how the prototype becomes a secure firm-wide system.</p>
         </section>
       </div>
     </main>
@@ -385,8 +385,8 @@
   <footer class="site-footer">
     <div class="shell footer-inner">
       <div class="footer-brand">
-        <img class="closedloop-logo" src="assets/brand/closedloop-logo.svg" alt="ClosedLoop" width="1324" height="200">
-        <p class="footer-copy">Forward Engineer Candidate Exercise for the fictional Blackwood &amp; Hart LLP customer scenario.</p>
+        <img class="closedloop-logo" src="assets/brand/closedloop-logo.svg" alt="Closedloop.ai" width="1324" height="200">
+        <p class="footer-copy">Forward engineer candidate exercise for the fictional Blackwood &amp; Hart LLP customer scenario.</p>
       </div>
       <p class="footer-meta">All data is fictional and synthetic.</p>
     </div>

@@ -1,9 +1,9 @@
-# Blackwood & Hart: Forward Engineer Interview Kit
+# Blackwood & Hart: Forward engineer interview kit
 
-Choose the assignment format that fits how you are viewing the kit:
+Read the assignment in either format:
 
-- [Browser assignment](index.html): branded version for a local browser. No web server is required.
-- [GitHub assignment](ASSIGNMENT.md): complete Markdown version for repository review.
+- [Browser assignment](index.html): branded local version. No web server required.
+- [Markdown assignment](ASSIGNMENT.md): complete version for repository review.
 
 ## Candidate resources
 
@@ -16,16 +16,16 @@ Choose the assignment format that fits how you are viewing the kit:
 
 ## Quick start
 
-1. [Fork the public kit](https://github.com/closedloop-ai/blackwood-hart-interview-kit/fork), then clone and work in your fork. The upstream repository is distribution-only. Do not open a pull request against it.
+1. [Fork the public kit](https://github.com/closedloop-ai/blackwood-hart-interview-kit/fork), then clone your fork. The upstream repository is read-only. Do not open a pull request against it.
 2. Read the [assignment](ASSIGNMENT.md) and [corpus guide](assets/sample-corpus/README.md).
 3. Review the [candidate worksheet](QUESTIONS.md) before customer discovery.
 4. Run the legacy portal mock:
    - macOS/Linux: `cd legacy-portal && ./run.sh`
    - Windows: `cd legacy-portal` then `run.bat`
-   - Maven: `mvn package`, then `java -jar target/blackwood-legacy-portal-1.0.0.jar`
+   - Maven: `mvn package`, then `java --add-modules jdk.httpserver -jar target/blackwood-legacy-portal-1.0.0.jar`
 
-Java 17+ is recommended. The mock uses only the JDK and does not connect to real services.
+Use Java 17 or newer. The mock uses only the JDK and does not connect to real services.
 
 ## Candidate data boundary
 
-All people, firms, clients, matters, agreements, and outcomes in this kit are fictional and synthetic. No legal advice or real client data is included.
+Every person, firm, client, matter, agreement, and result in this kit is fictional. The kit contains no legal advice or real client data.

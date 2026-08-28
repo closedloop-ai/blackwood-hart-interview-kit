@@ -1,8 +1,8 @@
 # Legacy portal mock
 
-This is a deliberately old-fashioned Java Swing desktop portal. `PortalDesktopLauncher` opens the portal in a normal desktop window with the integration constraints and visual character of the firm's legacy application.
+This Swing app stands in for the firm's legacy portal. It is intentionally dated. `PortalDesktopLauncher` opens it in a normal desktop window.
 
-The app starts a loopback bridge on `127.0.0.1:8765`. The portal lists the representative matter documents, loads each complete fixture from disk, simulates the existing research integrations, exposes the selected matter and user context, and opens a candidate-configured solution URL.
+The app starts a loopback bridge on `127.0.0.1:8765`. It loads complete matter documents from disk and exposes the selected document, matter, user, and permissions. The research connections are simulated. The candidate system opens in the default browser.
 
 ## Run
 
@@ -13,7 +13,7 @@ The app starts a loopback bridge on `127.0.0.1:8765`. The portal lists the repre
 
 Run from either the kit root (`./legacy-portal/run.sh`) or this directory (`./run.sh`) so the viewer can resolve `assets/sample-corpus`.
 
-The server binds only to loopback. It is a mock and does not implement production authentication.
+The server binds only to loopback. Authentication is intentionally absent.
 
 ## Related files
 

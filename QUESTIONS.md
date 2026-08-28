@@ -1,10 +1,10 @@
 # Candidate assumptions and questions
 
-Use this optional worksheet before customer discovery.
+Use this optional worksheet before discovery. Do not ask every question. Ask the ones that can change the build.
 
 [Return to the assignment](ASSIGNMENT.md).
 
-| Question | Why the answer changes the design | Current assumption | Customer answer |
+| Question | What it changes | Working assumption | Customer answer |
 |---|---|---|---|
 | What counts as firm “acceptance”? | Determines labels and evaluation | Executed clause plus partner disposition | |
 | Which document family is first? | Narrows taxonomy and retrieval | Commercial MSAs | |
