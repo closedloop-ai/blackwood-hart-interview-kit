@@ -4,7 +4,7 @@ Candidate take-home. Confidential.
 
 Build a legal negotiation assistant from the firm's history. Use the supplied matter archive to assess the Harborline agreement, show the precedent behind your position, and draft the response. Present working software, not a concept.
 
-[Open the browser version](index.html) or [return to the kit README](README.md).
+[Open the browser version](index.html), [download the PDF](output/pdf/blackwood-hart-forward-engineer-assignment.pdf), or [return to the kit README](README.md).
 
 ## Assignment at a glance
 

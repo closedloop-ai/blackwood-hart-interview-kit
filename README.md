@@ -4,6 +4,7 @@ Read the assignment in either format:
 
 - [Browser assignment](index.html): branded local version. No web server required.
 - [Markdown assignment](ASSIGNMENT.md): complete version for repository review.
+- [PDF assignment](output/pdf/blackwood-hart-forward-engineer-assignment.pdf): downloadable, print-ready version.
 
 ## Candidate resources
 
