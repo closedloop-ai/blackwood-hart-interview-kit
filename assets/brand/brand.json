@@ -1,0 +1,8 @@
+{
+  "firm": "Blackwood & Hart LLP",
+  "tagline": "Judgment, carried forward.",
+  "colors": {"navy":"#102A45","blue":"#234F72","gold":"#BD8B34","parchment":"#F5F1E8","ink":"#172433","muted":"#65717D"},
+  "typography": {"display":"Georgia, Times New Roman, serif","ui":"Arial, Helvetica, sans-serif"},
+  "voice": ["measured","specific","authoritative","plain-spoken","never absolute when evidence is weak"],
+  "product_label": "Precedent Lens"
+}

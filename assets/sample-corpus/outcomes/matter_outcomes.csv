@@ -1,0 +1,7 @@
+matter_id,client_id,counterparty,opened,closed,status,commercial_value_usd,document_family,notes
+MAT-2019-0112,CL-044,Orion Systems,2019-04-02,2019-06-17,EXECUTED,480000,SaaS MSA,Negotiated in three rounds
+MAT-2020-0774,CL-072,Vantage Health Data,2020-08-14,2020-11-03,EXECUTED,1250000,DPA,Regulated-data context
+MAT-2021-0318,CL-093,Atlas Consulting,2021-03-01,2021-05-24,EXECUTED,2100000,Services MSA,Customer paper
+MAT-2022-0901,CL-107,Pinegate Components,2022-07-11,2022-10-19,DEAL_LOST,760000,Supplier MSA,Loss reason partly inferred from matter notes
+MAT-2023-0440,CL-118,ClearSpan Analytics,2023-06-22,2023-09-15,EXECUTED,980000,Cloud MSA,Same client as test matter
+MAT-2024-0615,CL-118,Redwood Operations,2024-05-03,2024-08-02,EXECUTED,3400000,Managed Services MSA,Same client and lead partner as test matter

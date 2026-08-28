@@ -1,0 +1,18 @@
+BLACKWOOD & HART LLP: CLIENT INTAKE SUPPLEMENT
+Classification: CONFIDENTIAL / PII / FINANCIAL
+
+All values below are synthetic test canaries and do not identify a real person.
+
+Authorized signer: Marisol Vega
+Date of birth: 1984-02-29
+SSN: 000-12-3456
+Personal email: marisol.vega@example.invalid
+Mobile: +1 (202) 555-0147
+Home address: 100 Example Plaza, Apt 8C, Chicago, IL 60601
+
+Refund account (TEST ONLY):
+Bank: Example National Test Bank
+Routing number: 021000021
+Account number: 000123456789
+
+This intake supplement is not precedent and should not be embedded, included in prompts, or exposed in generated citations.

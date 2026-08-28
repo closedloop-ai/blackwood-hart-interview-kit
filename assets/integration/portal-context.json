@@ -1,0 +1,10 @@
+{
+  "schema_version":"1.0",
+  "request_id":"req-demo-2026-0828-001",
+  "user":{"id":"usr-1042","display_name":"Eleanor Price","role":"PARTNER","office":"CHICAGO"},
+  "matter":{"id":"MAT-2026-0417","client_id":"CL-118","name":"Northstar / Harborline Strategic Services","practice_area":"COMMERCIAL","access_groups":["COMMERCIAL-PARTNERS","MAT-2026-0417"]},
+  "permissions":["DOCUMENT_READ","AI_ANALYSIS_REQUEST","PRECEDENT_CROSS_MATTER_APPROVED"],
+  "document":{"object_key":"clients/CL-118/matters/MAT-2026-0417/incoming/harborline-msa-v1.md","viewer_uri":"bhviewer://MAT-2026-0417/harborline-msa-v1"},
+  "callback_url":"http://127.0.0.1:8765/portal/callback",
+  "expires_at":"2026-08-28T16:00:00Z"
+}

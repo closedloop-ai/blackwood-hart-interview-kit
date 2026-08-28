@@ -1,0 +1,6 @@
+legacy-portal/target/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

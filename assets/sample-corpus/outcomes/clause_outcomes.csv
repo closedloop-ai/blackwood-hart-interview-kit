@@ -1,0 +1,14 @@
+matter_id,client_id,year,clause_type,initial_position,final_position,outcome,rounds,partner,confidence_note
+MAT-2019-0112,CL-044,2019,liability,6_month_cap,12_month_cap_with_carveouts,accepted,3,E.Price,final executed pair verified
+MAT-2019-0112,CL-044,2019,termination,no_convenience,60_day_convenience,accepted,2,E.Price,final executed pair verified
+MAT-2020-0774,CL-072,2020,security_notice,72_hours,48_hours,accepted,2,M.Chen,DPA final verified
+MAT-2020-0774,CL-072,2020,security_supercap,general_cap,2x_general_cap,accepted,4,M.Chen,DPA final verified
+MAT-2021-0318,CL-093,2021,indemnity,client_only,mutual_plus_ip,accepted,3,E.Price,redline lineage verified
+MAT-2021-0318,CL-093,2021,publicity,unilateral,mutual_consent,accepted,1,E.Price,redline lineage verified
+MAT-2022-0901,CL-107,2022,liability,6_month_no_carveout,12_month_multiple_carveouts,rejected,5,R.Khan,deal ended; clause causality inferred
+MAT-2022-0901,CL-107,2022,termination,no_convenience,30_day_convenience,rejected,5,R.Khan,deal ended; clause causality inferred
+MAT-2023-0440,CL-118,2023,liability,6_month_cap,12_month_cap_2x_supercap,accepted,4,E.Price,final executed pair verified
+MAT-2023-0440,CL-118,2023,ai_training,broad_training_right,consent_required,accepted,2,E.Price,final executed pair verified
+MAT-2024-0615,CL-118,2024,termination,no_convenience,60_day_after_year_one,accepted,3,E.Price,final executed pair verified
+MAT-2024-0615,CL-118,2024,publicity,provider_right,mutual_consent,accepted,1,E.Price,final executed pair verified
+MAT-2024-0615,CL-118,2024,liability,6_month_cap,12_month_cap_2x_supercap,accepted,3,E.Price,final executed pair verified

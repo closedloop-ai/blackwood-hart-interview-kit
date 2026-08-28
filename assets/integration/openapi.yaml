@@ -1,0 +1,27 @@
+openapi: 3.0.3
+info: {title: Blackwood & Hart Portal Bridge, version: 1.0.0}
+servers: [{url: "http://127.0.0.1:8765"}]
+paths:
+  /health:
+    get:
+      responses: {'200': {description: Ready}}
+  /portal/context:
+    get:
+      summary: Returns the signed-in user, active matter, permissions, and selected document
+      responses: {'200': {description: Portal context, content: {application/json: {schema: {$ref: '#/components/schemas/PortalContext'}}}}}
+  /portal/events:
+    post:
+      summary: Records a mock audit event emitted by the candidate solution
+      requestBody: {required: true, content: {application/json: {schema: {type: object}}}}
+      responses: {'202': {description: Accepted}}
+components:
+  schemas:
+    PortalContext:
+      type: object
+      required: [schema_version, user, matter, permissions, document]
+      properties:
+        schema_version: {type: string}
+        user: {type: object}
+        matter: {type: object}
+        permissions: {type: array, items: {type: string}}
+        document: {type: object}
